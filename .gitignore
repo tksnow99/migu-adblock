@@ -1,0 +1,8 @@
+# Chrome 加载未打包扩展时自动生成的规则索引
+_metadata/
+
+# 临时文件
+.tmp*/
+*.log
+Thumbs.db
+.DS_Store

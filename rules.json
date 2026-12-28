@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ggxwb.miguvideo.com^",
+      "resourceTypes": ["xmlhttprequest", "script", "image", "media", "other", "ping", "sub_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ggicwb.miguvideo.com^",
+      "resourceTypes": ["xmlhttprequest", "script", "image", "media", "other", "ping", "sub_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ggmk.miguvideo.com^",
+      "resourceTypes": ["xmlhttprequest", "script", "image", "media", "other", "ping", "sub_frame"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ggv.cmvideo.cn^",
+      "resourceTypes": ["xmlhttprequest", "script", "image", "media", "other", "ping", "sub_frame"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "regexFilter": "^https?://display[0-9]*-?(h5-)?sc\\.miguvideo\\.com/",
+      "resourceTypes": ["xmlhttprequest", "script", "image", "media", "other", "ping", "sub_frame"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||www.miguvideo.com/mgs/common/miguplayerPlugins/prd/WWWggView.js",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||www.miguvideo.com/mgs/common/miguplayerPlugins/prd/css/style-WWWggView.css",
+      "resourceTypes": ["stylesheet"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||app-sc.miguvideo.com/common/v1/settings/BEFORE_PASTER_AD_CONFIG",
+      "resourceTypes": ["xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "regexFilter": "^https?://gg[a-z0-9-]*\\.(miguvideo\\.com|cmvideo\\.cn)/",
+      "resourceTypes": ["xmlhttprequest", "script", "image", "media", "other", "ping", "sub_frame"]
+    }
+  }
+]
